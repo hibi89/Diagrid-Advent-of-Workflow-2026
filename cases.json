@@ -1,0 +1,82 @@
+[
+  {
+    "case": "repeat",
+    "rows": [
+      {
+        "key": "PO42/pack",
+        "receipt": "P-001"
+      },
+      {
+        "key": "PO42/check",
+        "receipt": "C-001"
+      },
+      {
+        "key": "PO42/ship",
+        "receipt": "S-001"
+      },
+      {
+        "key": "PO42/ship",
+        "receipt": "S-001"
+      }
+    ],
+    "classification": "CLEAR",
+    "orders": 24
+  },
+  {
+    "case": "duplicate",
+    "rows": [
+      {
+        "key": "PO42/pack",
+        "receipt": "P-001"
+      },
+      {
+        "key": "PO42/check",
+        "receipt": "C-001"
+      },
+      {
+        "key": "PO42/ship",
+        "receipt": "S-001"
+      },
+      {
+        "key": "PO42/ship",
+        "receipt": "S-002"
+      }
+    ],
+    "classification": "DUPLICATE",
+    "orders": 24
+  },
+  {
+    "case": "unknown",
+    "rows": [
+      {
+        "key": "PO42/pack",
+        "receipt": "P-001"
+      },
+      {
+        "key": "PO42/check",
+        "receipt": "C-001"
+      }
+    ],
+    "classification": "UNKNOWN",
+    "orders": 2
+  },
+  {
+    "case": "mismatch",
+    "rows": [
+      {
+        "key": "PO42/pack",
+        "receipt": "P-001"
+      },
+      {
+        "key": "PO42/check",
+        "receipt": "C-001"
+      },
+      {
+        "key": "PO42/ship",
+        "receipt": "S-099"
+      }
+    ],
+    "classification": "MISMATCH",
+    "orders": 6
+  }
+]

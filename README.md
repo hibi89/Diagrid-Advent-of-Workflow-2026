@@ -9,11 +9,11 @@ Did a retry send two parcels or produce two observations of one dispatch?
 | Milestone | Status |
 |---|---|
 | Design | v1.0 · 2026-12-26 |
-| Implementation and evidence | Planned |
-| Submission | Pending · deadline 2027-01-04 07:59 KST |
+| Implementation and evidence | [Recorded runs and replay lab](REPORT.md) |
+| Submission | 12 submitted · organizer review pending at last check |
 
 ### First demonstration
 
 Drop the response after persistence. Contrast two attempts and one receipt with two independent receipts. Remove receipt access to exercise the unknown state.
 
-IL LABS · Independent project concept. All examples are proposed test cases. No measured results or sponsor endorsement are claimed.
+IL LABS · Independent project. See report for the scope of synthetic and live local tests.
