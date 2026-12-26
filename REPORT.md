@@ -29,6 +29,13 @@ The 56 orderings are permutations of four fixed fixtures, not independent produc
 
 ## Public video · 26 December 2026
 
+[Diagrid Advent of Workflow 2026 | AFTERIMAGE – Did We Ship It Twice?](https://youtu.be/IAN-Ew-bhVc) is the approved English cut on GTOedm. The [Challenge 12 reviewer note](https://github.com/diagrid-labs/advent-of-workflow-leaderboard/issues/131) links directly to the local Dapr run at 00:20. The opening is a separate SQLite simulation. Original evidence and submission commit are unchanged.
+
+- AFTERIMAGE-Bright.mp4 · English AI voice · 1920 × 1080 · 772 frames at 24 fps.
+- SHA-256 544B70F627B7C0637ADB907DB77DE06FF5BC04DF325C9D4C028C715CF840690B
+
+## Archived first cut · now private
+
 [Did We Ship It Twice? | AFTERIMAGE · Diagrid Advent of Workflow 2026](https://youtu.be/CobT8pixlzc) was published publicly on GTOedm. YouTube Studio reported no issues at publication. The first auto-generated thumbnail shows the gift and opening question. Studio advised that external links in descriptions require channel verification to be clickable.
 
 The film opens with the separate SQLite simulation. At 00:23, it switches to local Dapr execution evidence. English titles, Korean subtitles and original sound effects carry the story. Narration was omitted after the voice file could not be recovered.
