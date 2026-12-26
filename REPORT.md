@@ -26,3 +26,13 @@
 Run python afterimage.py and python build.py with Python 3.11. Open AFTERIMAGE.html offline. A synthetic order commits receipts and closes the connection before confirmation. Reopening models the ledger read after a lost reply. The caller log is illustrative. This is not a live Dapr connector or an actual carrier. 
 
 The 56 orderings are permutations of four fixed fixtures, not independent production transactions. Repeated reads of one receipt stayed clear (24). Distinct receipts for the same dispatch were flagged (24). Missing proof remained unknown (2). A changed reference was flagged for review (6). Two further assertions cover unrelated orders and an earlier missing step. A naive alert on every retry would incorrectly flag the repeated-read example. The first differing step follows the ordered baseline, not arbitrary graph inference. 8 desktop and mobile checks exercised four panels at two widths.
+
+## Public video · 26 December 2026
+
+[Did We Ship It Twice? | AFTERIMAGE · Diagrid Advent of Workflow 2026](https://youtu.be/CobT8pixlzc) was published publicly on GTOedm. YouTube Studio reported no issues at publication. The first auto-generated thumbnail shows the gift and opening question. Studio advised that external links in descriptions require channel verification to be clickable.
+
+The film opens with the separate SQLite simulation. At 00:23, it switches to local Dapr execution evidence. English titles, Korean subtitles and original sound effects carry the story. Narration was omitted after the voice file could not be recovered.
+
+- AFTERIMAGE-34.mp4 · 1920 × 1080 · 24 fps · 816 frames · 34 seconds. Full local audio and video decode passed.
+- SHA-256 of the uploaded source file: B948216CD9AE8DB5B62F0021F7163A18DECD9EACAB9C2820EE4E4C887032ECA8
+- All twelve submissions still carried the pending label at the publication check. The video is supplementary.
